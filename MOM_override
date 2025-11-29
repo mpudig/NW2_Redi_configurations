@@ -37,13 +37,17 @@ KH_RES_FN_POWER = 100           ! default = 2
                                 ! The power of dx/Ld in the Kh resolution function.  Any positive integer may be
                                 ! used, although even integers are more efficient to calculate.  Setting this
                                 ! greater than 100 results in a step-function being used.
-KHTR_USE_EBT_STRUCT = True      !   [Boolean] default = False
-                                ! If true, uses the equivalent barotropic structure as the vertical structure of
+KHTR_USE_SQG_STRUCT = True      !   [Boolean] default = False
+                                ! If true, uses the surface quasigeostrophic structure as the vertical structure of
                                 ! tracer diffusivity.
+SQG_EXPO = 1.75			!  [nondim] Default 1.0.
+	 			! Exponent for SQG vertical structure.
+
 
 ! === module MOM_tracer_hor_diff ===
 KHTR = 2400.0                     !   [m2 s-1] default = 0.0
                                 ! The background along-isopycnal tracer diffusivity.
+
 
 ! === module regional_dyes ===
 
